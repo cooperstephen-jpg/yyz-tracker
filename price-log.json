@@ -816,13 +816,6 @@
     ],
     "January 2027": [
       {
-        "scanDate": "2026-07-27",
-        "latestPrice": 1596,
-        "cheapestDate": 1781841600,
-        "scanAvg": 1678,
-        "dataPoints": 61
-      },
-      {
         "scanDate": "2026-08-03",
         "latestPrice": 1596,
         "cheapestDate": 1781841600,
@@ -954,6 +947,13 @@
         "cheapestDate": 1794546000,
         "scanAvg": 2041,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 1741,
+        "cheapestDate": 1794546000,
+        "scanAvg": 2033,
+        "dataPoints": 61
       }
     ],
     "February 2027": [
@@ -1089,6 +1089,13 @@
         "cheapestDate": 1796965200,
         "scanAvg": 1541,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 1504,
+        "cheapestDate": 1797656400,
+        "scanAvg": 1536,
+        "dataPoints": 61
       }
     ],
     "March 2027": [
@@ -1189,6 +1196,13 @@
         "cheapestDate": 1797310800,
         "scanAvg": 1539,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 1470,
+        "cheapestDate": 1797829200,
+        "scanAvg": 1534,
+        "dataPoints": 61
       }
     ],
     "April 2027": [
@@ -1261,6 +1275,13 @@
         "cheapestDate": 1796965200,
         "scanAvg": 1548,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 1470,
+        "cheapestDate": 1797829200,
+        "scanAvg": 1544,
+        "dataPoints": 61
       }
     ],
     "May 2027": [
@@ -1312,6 +1333,13 @@
         "cheapestDate": 1796965200,
         "scanAvg": 1565,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 1470,
+        "cheapestDate": 1797829200,
+        "scanAvg": 1559,
+        "dataPoints": 61
       }
     ],
     "June 2027": [
@@ -1335,6 +1363,13 @@
         "cheapestDate": 1792468800,
         "scanAvg": 1761,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 1687,
+        "cheapestDate": 1795755600,
+        "scanAvg": 1759,
+        "dataPoints": 61
       }
     ]
   },
@@ -2155,13 +2190,6 @@
     ],
     "January 2027": [
       {
-        "scanDate": "2026-07-27",
-        "latestPrice": 1357,
-        "cheapestDate": 1784865600,
-        "scanAvg": 1707,
-        "dataPoints": 61
-      },
-      {
         "scanDate": "2026-08-03",
         "latestPrice": 1357,
         "cheapestDate": 1784865600,
@@ -2293,6 +2321,13 @@
         "cheapestDate": 1792468800,
         "scanAvg": 1839,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 1548,
+        "cheapestDate": 1792641600,
+        "scanAvg": 1854,
+        "dataPoints": 61
       }
     ],
     "February 2027": [
@@ -2428,6 +2463,13 @@
         "cheapestDate": 1793160000,
         "scanAvg": 1363,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 1224,
+        "cheapestDate": 1793160000,
+        "scanAvg": 1368,
+        "dataPoints": 61
       }
     ],
     "March 2027": [
@@ -2528,6 +2570,13 @@
         "cheapestDate": 1793505600,
         "scanAvg": 1602,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 1203,
+        "cheapestDate": 1793505600,
+        "scanAvg": 1597,
+        "dataPoints": 61
       }
     ],
     "April 2027": [
@@ -2600,6 +2649,13 @@
         "cheapestDate": 1794459600,
         "scanAvg": 1352,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 879,
+        "cheapestDate": 1794459600,
+        "scanAvg": 1303,
+        "dataPoints": 61
       }
     ],
     "May 2027": [
@@ -2651,6 +2707,13 @@
         "cheapestDate": 1794546000,
         "scanAvg": 1371,
         "dataPoints": 61
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 954,
+        "cheapestDate": 1794546000,
+        "scanAvg": 1316,
+        "dataPoints": 61
       }
     ],
     "June 2027": [
@@ -2673,6 +2736,13 @@
         "latestPrice": 879,
         "cheapestDate": 1794459600,
         "scanAvg": 1239,
+        "dataPoints": 61
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 879,
+        "cheapestDate": 1794459600,
+        "scanAvg": 1197,
         "dataPoints": 61
       }
     ]
@@ -3494,13 +3564,6 @@
     ],
     "January 2027": [
       {
-        "scanDate": "2026-07-27",
-        "latestPrice": 1865,
-        "cheapestDate": 1784779200,
-        "scanAvg": 2087,
-        "dataPoints": 61
-      },
-      {
         "scanDate": "2026-08-03",
         "latestPrice": 1760,
         "cheapestDate": 1785729600,
@@ -3632,6 +3695,13 @@
         "cheapestDate": 1792555200,
         "scanAvg": 1913,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 1581,
+        "cheapestDate": 1797483600,
+        "scanAvg": 1925,
+        "dataPoints": 61
       }
     ],
     "February 2027": [
@@ -3767,6 +3837,13 @@
         "cheapestDate": 1792641600,
         "scanAvg": 1427,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 1290,
+        "cheapestDate": 1792641600,
+        "scanAvg": 1430,
+        "dataPoints": 61
       }
     ],
     "March 2027": [
@@ -3867,6 +3944,13 @@
         "cheapestDate": 1792555200,
         "scanAvg": 1863,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 1621,
+        "cheapestDate": 1792641600,
+        "scanAvg": 1862,
+        "dataPoints": 61
       }
     ],
     "April 2027": [
@@ -3939,6 +4023,13 @@
         "cheapestDate": 1792123200,
         "scanAvg": 1834,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 1630,
+        "cheapestDate": 1795323600,
+        "scanAvg": 1852,
+        "dataPoints": 61
       }
     ],
     "May 2027": [
@@ -3990,6 +4081,13 @@
         "cheapestDate": 1795064400,
         "scanAvg": 1920,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 1700,
+        "cheapestDate": 1795064400,
+        "scanAvg": 1907,
+        "dataPoints": 61
       }
     ],
     "June 2027": [
@@ -4013,6 +4111,13 @@
         "cheapestDate": 1792641600,
         "scanAvg": 2048,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 1958,
+        "cheapestDate": 1792641600,
+        "scanAvg": 2050,
+        "dataPoints": 61
       }
     ]
   },
@@ -4833,13 +4938,6 @@
     ],
     "January 2027": [
       {
-        "scanDate": "2026-07-27",
-        "latestPrice": 471,
-        "cheapestDate": 1784779200,
-        "scanAvg": 538,
-        "dataPoints": 61
-      },
-      {
         "scanDate": "2026-08-03",
         "latestPrice": 471,
         "cheapestDate": 1784779200,
@@ -4971,6 +5069,13 @@
         "cheapestDate": 1793246400,
         "scanAvg": 536,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 389,
+        "cheapestDate": 1793246400,
+        "scanAvg": 549,
+        "dataPoints": 61
       }
     ],
     "February 2027": [
@@ -5106,6 +5211,13 @@
         "cheapestDate": 1793073600,
         "scanAvg": 353,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 282,
+        "cheapestDate": 1793073600,
+        "scanAvg": 355,
+        "dataPoints": 61
       }
     ],
     "March 2027": [
@@ -5206,6 +5318,13 @@
         "cheapestDate": 1795669200,
         "scanAvg": 353,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 293,
+        "cheapestDate": 1795669200,
+        "scanAvg": 348,
+        "dataPoints": 61
       }
     ],
     "April 2027": [
@@ -5278,6 +5397,13 @@
         "cheapestDate": 1795410000,
         "scanAvg": 380,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 295,
+        "cheapestDate": 1795410000,
+        "scanAvg": 377,
+        "dataPoints": 61
       }
     ],
     "May 2027": [
@@ -5329,6 +5455,13 @@
         "cheapestDate": 1795410000,
         "scanAvg": 387,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 285,
+        "cheapestDate": 1795410000,
+        "scanAvg": 383,
+        "dataPoints": 61
       }
     ],
     "June 2027": [
@@ -5352,6 +5485,13 @@
         "cheapestDate": 1796014800,
         "scanAvg": 355,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 285,
+        "cheapestDate": 1796014800,
+        "scanAvg": 356,
+        "dataPoints": 61
       }
     ]
   },
@@ -6172,13 +6312,6 @@
     ],
     "January 2027": [
       {
-        "scanDate": "2026-07-27",
-        "latestPrice": 561,
-        "cheapestDate": 1780891200,
-        "scanAvg": 688,
-        "dataPoints": 61
-      },
-      {
         "scanDate": "2026-08-03",
         "latestPrice": 561,
         "cheapestDate": 1780891200,
@@ -6310,6 +6443,13 @@
         "cheapestDate": 1794200400,
         "scanAvg": 771,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 533,
+        "cheapestDate": 1794200400,
+        "scanAvg": 771,
+        "dataPoints": 61
       }
     ],
     "February 2027": [
@@ -6445,6 +6585,13 @@
         "cheapestDate": 1795755600,
         "scanAvg": 563,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 450,
+        "cheapestDate": 1795755600,
+        "scanAvg": 560,
+        "dataPoints": 61
       }
     ],
     "March 2027": [
@@ -6545,6 +6692,13 @@
         "cheapestDate": 1795755600,
         "scanAvg": 598,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 441,
+        "cheapestDate": 1795755600,
+        "scanAvg": 576,
+        "dataPoints": 61
       }
     ],
     "April 2027": [
@@ -6617,6 +6771,13 @@
         "cheapestDate": 1795755600,
         "scanAvg": 526,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 441,
+        "cheapestDate": 1795755600,
+        "scanAvg": 530,
+        "dataPoints": 61
       }
     ],
     "May 2027": [
@@ -6668,6 +6829,13 @@
         "cheapestDate": 1796101200,
         "scanAvg": 553,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 432,
+        "cheapestDate": 1796101200,
+        "scanAvg": 543,
+        "dataPoints": 61
       }
     ],
     "June 2027": [
@@ -6691,6 +6859,13 @@
         "cheapestDate": 1796101200,
         "scanAvg": 564,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 432,
+        "cheapestDate": 1796101200,
+        "scanAvg": 556,
+        "dataPoints": 61
       }
     ]
   },
@@ -7511,13 +7686,6 @@
     ],
     "January 2027": [
       {
-        "scanDate": "2026-07-27",
-        "latestPrice": 685,
-        "cheapestDate": 1784865600,
-        "scanAvg": 702,
-        "dataPoints": 61
-      },
-      {
         "scanDate": "2026-08-03",
         "latestPrice": 682,
         "cheapestDate": 1785384000,
@@ -7649,6 +7817,13 @@
         "cheapestDate": 1793246400,
         "scanAvg": 699,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 557,
+        "cheapestDate": 1793246400,
+        "scanAvg": 718,
+        "dataPoints": 61
       }
     ],
     "February 2027": [
@@ -7784,6 +7959,13 @@
         "cheapestDate": 1792728000,
         "scanAvg": 576,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 452,
+        "cheapestDate": 1792728000,
+        "scanAvg": 579,
+        "dataPoints": 61
       }
     ],
     "March 2027": [
@@ -7884,6 +8066,13 @@
         "cheapestDate": 1792728000,
         "scanAvg": 654,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 506,
+        "cheapestDate": 1797570000,
+        "scanAvg": 654,
+        "dataPoints": 61
       }
     ],
     "April 2027": [
@@ -7956,6 +8145,13 @@
         "cheapestDate": 1797310800,
         "scanAvg": 732,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 657,
+        "cheapestDate": 1797829200,
+        "scanAvg": 727,
+        "dataPoints": 61
       }
     ],
     "May 2027": [
@@ -8007,6 +8203,13 @@
         "cheapestDate": 1797310800,
         "scanAvg": 731,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 614,
+        "cheapestDate": 1797829200,
+        "scanAvg": 719,
+        "dataPoints": 61
       }
     ],
     "June 2027": [
@@ -8030,6 +8233,13 @@
         "cheapestDate": 1793419200,
         "scanAvg": 736,
         "dataPoints": 62
+      },
+      {
+        "scanDate": "2026-12-21",
+        "latestPrice": 708,
+        "cheapestDate": 1793419200,
+        "scanAvg": 741,
+        "dataPoints": 61
       }
     ]
   }
